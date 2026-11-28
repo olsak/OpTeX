@@ -522,6 +522,7 @@ _ENV.luatexbase = {
         function_table[luafnalloc] = false
         return luafnalloc
     end,
+    new_luacommand = define_lua_command,
     callback_descriptions = callback.callback_descriptions,
     create_callback = callback.create_callback,
     add_to_callback = callback.add_to_callback,
