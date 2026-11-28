@@ -514,6 +514,14 @@ _ENV.luatexbase = {
     -- `provides_module` is needed by older version of luaotfload
     provides_module = function() end,
     new_attribute = alloc.new_attribute,
+    -- `new_luafunction`: The slot is reserved
+    -- by `false`, so `#function_table + 1` doesn't return it again before
+    -- the caller assigns its function.
+    new_luafunction = function()
+        local luafnalloc = #function_table + 1
+        function_table[luafnalloc] = false
+        return luafnalloc
+    end,
     callback_descriptions = callback.callback_descriptions,
     create_callback = callback.create_callback,
     add_to_callback = callback.add_to_callback,

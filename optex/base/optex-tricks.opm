@@ -1411,12 +1411,6 @@ end,'global') % we want to keep the meanig after group
 %%%%%%%%%%%%
 
 \_directlua{
-  local funcs = lua.get_functions_table()
-  local luafunction_count = \_csstring#funcs
-  luatexbase.new_luafunction = function(name)
-     luafunction_count = math.max(\_csstring#funcs,luafunction_count) + 1
-     return luafunction_count
-  end
   luatexbase.callbacktypes.pre_append_to_vlist_filter = "list"
   require'lua-ul'
 }
