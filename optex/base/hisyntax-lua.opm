@@ -1,6 +1,6 @@
 %% This is part of the OpTeX project, see http://petr.olsak.net/optex
 
-\_codedecl \_hisyntaxlua {Syntax highlighting for Lua sources <2025-12-02>}
+\_codedecl \_hisyntaxlua {Syntax highlighting for Lua sources <2026-11-29>}
 
 \_newtoks \_hisyntaxlua  \_newtoks \_hicolorslua
 
@@ -26,9 +26,9 @@
    \_replfromto {[=[}{]=]}   {\x S{[=[#1]=]}}%     strings [=[...]=]
    \_replfromto {[==[}{]==]}   {\x S{[==[#1]==]}}%    strings [==[...]==]
    \_replfromto {[===[}{]===]} {\x S{[===[#1]===]}}%  strings [===[...]===]
+   \_replfromto {--}{^^J}    {\z C{--#1}^^J}%   single line comment --...
    \_replfromto {"}{"}       {\x S{"#1"}}%     "..."
    \_replfromto {'}{'}       {\x S{'#1'}}%     "..."
-   \_replfromto {--}{^^J}    {\z C{--#1}^^J}%   single line comment --...
    \_edef\_tmpa {{<<}{>>}{//}{==}{\_string~=}{<=}{>=}{::}{...}{..}%
       +-*/\_pcent^\_csstring\#\_string&\_string~|%
       <>=()]\_string{\_string}[];:,.}% other tokens
@@ -92,7 +92,7 @@ comment
 print(1+1)
 \endtt
 
-
+2026-11-29 bug fixed: -- has higher priority than '
 2025-12-02 comments and strings with [=[, [==[, [===[ supported
 2025-11-28 multi line comment fixed
 2021-06-29 released

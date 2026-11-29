@@ -1,6 +1,6 @@
 % This is macro package used by OpTeX, see http://petr.olsak.net/optex
 
-\_codedecl \tikzpicture {TikZ for OpTeX <2023-03-04>}
+\_codedecl \tikzpicture {TikZ for OpTeX <2026-11-29>}
 \_namespace{pgf}
 \_catcode`\@=11
 \_let\_optexforeach=\foreach
@@ -45,7 +45,7 @@
    This is the reason why we re-define `\input` temporarily.
    \_cod
 
-\def\input#1\relax{}
+\long\def\input#1\AtBeginShipout#2{}
 \def\AtBeginShipout#1{}
 \_input pgfutil-plain.def
 \let\input=\_input
@@ -165,6 +165,7 @@
 \_endcode
 
 History:
+2026-11-29  \def\input hack modified, because pgfutil-plain.def was changed
 2023-03-04  \_tikz_foreach used during \usetikzlibrary (bug fix).
 2022-03-18  Tikz's \foreach only in its environment.
 2022-03-05  resources management re-implemented.
