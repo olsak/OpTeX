@@ -75,7 +75,8 @@
    deactivates it.
    \_cod ----------------------------
 
-\_def\_verbchar#1{%
+\_def\_verbchar{\_ea\_verbcharA\_string}
+\_def\_verbcharA#1{%
    \_ifx\_savedttchar\_undefined\_else \_catcode\_savedttchar=\_savedttcharc \_fi
    \_chardef\_savedttchar=`#1
    \_chardef\_savedttcharc=\_catcode`#1
@@ -398,6 +399,7 @@
 \_endinput
 
 History:
+2026-12=14 ... \_verbchar accepts now a character with non-standard catcode
 2026-05-20 ... \_sevenrm by local \_thefontscale, collision with OpTeX trick 0159 fixed
 2025-12-02 ... \_nograb introduced, see aso https://github.com/olsak/OpTeX/pull/215
 2024-11-05 ... \ttline=0 is local in \begtt, \verbinput, \everytt parameters
