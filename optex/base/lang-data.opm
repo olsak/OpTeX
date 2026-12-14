@@ -152,7 +152,7 @@
 \_langw pt  Capítulo     Tabela      Figura       Assunto
 \_monthw pt janeiro fevereiro março abril maio junho julho agosto
             setembro outubro novembro dezembro 
-\_sdef{_mt:today:pt}{\_the\_day~de \_mtext{m\_the\_month}~ de \_the\_year}
+\_sdef{_mt:today:pt}{\_the\_day~de \_mtext{m\_the\_month}~de \_the\_year}
 \_quotationmarks pt {«»“”}
 % todo
 
