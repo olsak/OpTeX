@@ -236,8 +236,48 @@
 }
 \_def \_compoundcharshe {}
 
+\_langdata hr {Croatian}   % ------------------------------------------------
+%           Chapter      Table       Figure       Subject
+\_langw hr  Poglavlje     Tablica     Slika      Predmet
+%           {, and }  { et al.} {\,ed.} {cit.~} {Vol.~} {No.~} {pp.~} {~p.} {,~ed.} {,~eds.}
+%           {Available from } {Available also from }
+%           {Bachelor's Thesis} {Master's Thesis} {Ph.D. Thesis}
+\_langb hr  { i } { i~dr. } {\,ur.} {v.~} {vol.~} {br.~} {str.~} {~str.} {,~ur.} {,~urednici}
+            {Dostupno na } {Dostupno i na }
+            {Završni rad} {Diplomski rad} {Doktorska disertacija}
+%           January February March April May June
+%           July August September October November December
+\_monthw hr siječnja veljače ožujka travnja svibnja lipnja
+            srpnja kolovoza rujna listopada studenoga prosinca
+\_sdef{_mt:today:hr}{\_the\_day.~\_mtext{m\_the\_month} \_the\_year.} % date format
+\_quotationmarks hr {„”‚‘}
+\_preplangmore   hr {\_frenchspacing \_postexhyphenchar=`\-
+                     \_def\_langreset{\_postexhyphenchar=0 }}
+%
+\_def \_sortingdatahr {% it is not a subset of \_sortingdatalatin, there is different order
+  /,{ },-,&,@,%
+  aA,bB,cC,čČ,ćĆ,dD,%
+  ǵ^^SǴ,% dž Dž DŽ              % in Academy Dictionary/Rječnik JAZU denoted by ǵ Ǵ
+  đĐ,%
+  eE,fF,gG,hH,iI,jJ,kK,lL,%
+  ļ^^VĻ,% lj Lj LJ              % in Academy Dictionary/Rječnik JAZU denoted by ļ Ļ 
+  mM,nN,%
+  ń^^YŃ% nj Nj NJ               % in Academy Dictionary/Rječnik JAZU denoted by ń Ń
+  oO,pP,qQ,rR,sS,šŠ,tT,uU,vV,%          for foreign names/words qQ,wW,xX,yY are used,
+  wW,xX,yY,zZ,%                         and are separately listed in indices/dictionaries
+  žŽ,%
+  0,1,2,3,4,5,6,7,8,9,'%
+}
+%
+\_let \_ignoredcharshr = \_ignoredcharsgeneric
+\_def \_compoundcharshr {dž:ǵ Dž:^^S DŽ:Ǵ lj:ļ Lj:^^V LJ:Ļ nj:ń Nj:^^Y NJ:Ń}
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
 \_endcode
 
+2026-10-12: Croatian added (by Nenad Antonić).
 2026-07-20: redundant \_postexhyphenchar=0 removed
 2026-05-17: \_quotationmarks fr redefined
 2026-05-12: \_quotationmarks corrected by https://en.wikipedia.org/wiki/Quotation_mark
